@@ -176,3 +176,9 @@ Then, notify org members to close the original.
 Without going to the complete adoption of a PR, sometimes the author needs help to get it approved or passing CI.
 Those PRs can be labeled as *[S-Needs-Help](https://github.com/bevyengine/bevy/labels/S-Needs-Help)*, and opening PRs on them is welcomed to fix the last few points, resolve conflicts to pass CI.
 You will need to work closely with the original author or one of the maintainer to add your commits to the original PR.
+
+## Urgent Patches
+
+If your PR fixes an issue that you would like to see merged into the next patch release, simply state this in your PR description along with your reasoning.
+A member of the triage team will tag it with the appropriate milestone for further review.
+Ultimately, a maintainer makes the final decision on whether a PR should be merged for a particular milestone.
