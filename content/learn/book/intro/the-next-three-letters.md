@@ -72,7 +72,10 @@ Then, when systems are run as part of a Bevy [app](../../the-game-loop/app), the
 ```rs
 fn main() {
     App::new()
-        .add_systems(Update, (my_system, my_other_system))
+        // These two particular systems will not run in parallel.
+        // `tick_down_poison` should not change the `Poison` component
+        // while `apply_poison` reads it!
+        .add_systems(Update, (apply_poison, tick_down_poison))
         .run();
 }
 ```
